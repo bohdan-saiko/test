@@ -1,1 +1,1 @@
-const variable = 30
+const variable = 45
