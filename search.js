@@ -1,1 +1,1 @@
-const query = ""
+const query = "urgent"
